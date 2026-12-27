@@ -4,6 +4,16 @@
 
 Veymant is a multi-tenant AI-powered HR workspace built on a FastAPI backend, a React/Vite/TypeScript web frontend, and an existing native Android Jetpack Compose client (no iOS app yet).
 
+## Watch the 80-second product tour
+
+[![Veymant on desktop and mobile. Open the product tour on GitHub.](docs/media/veymant-tour.png)](https://github.com/Kishori24/genai-hr-assistant/releases/tag/veymant-tour-v1)
+
+[Download the film (MP4)](https://github.com/Kishori24/genai-hr-assistant/releases/download/veymant-tour-v1/Veymant-Film-Orbit.mp4) · [Smaller download](https://github.com/Kishori24/genai-hr-assistant/releases/download/veymant-tour-v1/Veymant-Compact-Orbit.mp4) · [Chapters and video description](https://github.com/Kishori24/genai-hr-assistant/releases/tag/veymant-tour-v1) · [Open Veymant](https://veymant.vercel.app/)
+
+Follow a hiring team from workspace setup to an offer draft. See how three listed skills out of four become a question for the interviewer, then explore onboarding, daily HR operations, governance and the Veymant AI brief.
+
+The tour uses synthetic records, on-screen text and an original instrumental soundtrack. The hiring team reviews the evidence and retains decision authority.
+
 ## Run a local AI demonstration
 
 Use synthetic data only. On Windows x64 with Python 3.11+, install the backend requirements and run `python backend/local_demo.py` from the repository root. The first launch retrieves and verifies about 520 MB of [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b13649) and [Qwen2.5 0.5B Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF). Cached files stay in the Windows local application data directory under Veymant/LocalAI. The launcher starts a private model server and an isolated API with a fresh SQLite database. Closing the launcher discards that database. Browser storage is separate, so use a private browser window.
