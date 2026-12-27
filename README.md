@@ -6,9 +6,9 @@ Veymant is a multi-tenant AI-powered HR workspace built on a FastAPI backend, a 
 
 ## Watch the 80-second product tour
 
-[![Veymant on desktop and mobile. Open the product tour on GitHub.](docs/media/veymant-tour.png)](https://github.com/Kishori24/genai-hr-assistant/releases/tag/veymant-tour-v1)
+[![Veymant on desktop and mobile. Open the product tour on GitHub.](docs/media/veymant-tour.png)](https://github.com/Kishori24/Veymant/releases/tag/veymant-tour-v1)
 
-[Download the film (MP4)](https://github.com/Kishori24/genai-hr-assistant/releases/download/veymant-tour-v1/Veymant-Film-Orbit.mp4) · [Smaller download](https://github.com/Kishori24/genai-hr-assistant/releases/download/veymant-tour-v1/Veymant-Compact-Orbit.mp4) · [Chapters and video description](https://github.com/Kishori24/genai-hr-assistant/releases/tag/veymant-tour-v1) · [Open Veymant](https://veymant.vercel.app/)
+[Download the film (MP4)](https://github.com/Kishori24/Veymant/releases/download/veymant-tour-v1/Veymant-Film-Orbit.mp4) · [Smaller download](https://github.com/Kishori24/Veymant/releases/download/veymant-tour-v1/Veymant-Compact-Orbit.mp4) · [Chapters and video description](https://github.com/Kishori24/Veymant/releases/tag/veymant-tour-v1) · [Open Veymant](https://veymant.vercel.app/)
 
 Follow a hiring team from workspace setup to an offer draft. See how three listed skills out of four become a question for the interviewer, then explore onboarding, daily HR operations, governance and the Veymant AI brief.
 
